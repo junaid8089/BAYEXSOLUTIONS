@@ -1,8 +1,11 @@
 /* ==========================================================================
-   BayexSolutions - Application Logic
+   BayexSolutions - Brand Application Logic
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
+  // 0. Loading Screen Handler
+  initLoadingScreen();
+
   // 1. Initialize HTML5 Canvas AI Neural Network Background
   initHeroCanvas();
 
@@ -21,8 +24,8 @@ document.addEventListener('DOMContentLoaded', () => {
   // 6. Interactive Process Timeline
   initTimeline();
 
-  // 7. Portfolio Category Filter & Case Study Modals
-  initPortfolio();
+  // 7. Solutions Filter & Case Study Modals
+  initSolutions();
 
   // 8. Interactive Pricing & Project Cost Calculator
   initPricingCalculator();
@@ -36,12 +39,24 @@ document.addEventListener('DOMContentLoaded', () => {
   // 11. AI Chatbot Widget ("BayexBot")
   initAIChatbot();
 
-  // 12. Cookie Consent Banner & Back to Top Progress
+  // 12. Cookie Consent Banner & Scroll Logic
   initCookieAndScroll();
 });
 
 /* --------------------------------------------------------------------------
-   1. Hero Neural Canvas Animation
+   0. Loading Screen
+   -------------------------------------------------------------------------- */
+function initLoadingScreen() {
+  const loader = document.getElementById('loading-screen');
+  if (loader) {
+    setTimeout(() => {
+      loader.classList.add('hidden');
+    }, 600);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   1. Hero Neural Canvas Animation (Logo Brand Colors)
    -------------------------------------------------------------------------- */
 function initHeroCanvas() {
   const canvas = document.getElementById('hero-canvas');
@@ -50,8 +65,8 @@ function initHeroCanvas() {
   const ctx = canvas.getContext('2d');
   let width, height;
   let particles = [];
-  const maxParticles = 70;
-  const maxDistance = 140;
+  const maxParticles = 75;
+  const maxDistance = 150;
 
   let mouse = { x: null, y: null, radius: 180 };
 
@@ -74,14 +89,17 @@ function initHeroCanvas() {
   window.addEventListener('resize', resize);
   resize();
 
+  // Color palette matching BayexSolutions logo
+  const logoColors = ['#0047AB', '#0070F3', '#0099FF', '#00D2FF'];
+
   class Particle {
     constructor() {
       this.x = Math.random() * width;
       this.y = Math.random() * height;
-      this.vx = (Math.random() - 0.5) * 1.2;
-      this.vy = (Math.random() - 0.5) * 1.2;
+      this.vx = (Math.random() - 0.5) * 1.3;
+      this.vy = (Math.random() - 0.5) * 1.3;
       this.radius = Math.random() * 2.5 + 1.5;
-      this.color = Math.random() > 0.5 ? '#2563eb' : '#06b6d4';
+      this.color = logoColors[Math.floor(Math.random() * logoColors.length)];
     }
 
     update() {
@@ -98,8 +116,8 @@ function initHeroCanvas() {
         const dist = Math.sqrt(dx * dx + dy * dy);
         if (dist < mouse.radius) {
           const force = (mouse.radius - dist) / mouse.radius;
-          this.x += (dx / dist) * force * 2;
-          this.y += (dy / dist) * force * 2;
+          this.x += (dx / dist) * force * 2.2;
+          this.y += (dy / dist) * force * 2.2;
         }
       }
     }
@@ -108,7 +126,7 @@ function initHeroCanvas() {
       ctx.beginPath();
       ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
       ctx.fillStyle = this.color;
-      ctx.shadowBlur = 10;
+      ctx.shadowBlur = 12;
       ctx.shadowColor = this.color;
       ctx.fill();
       ctx.shadowBlur = 0;
@@ -136,7 +154,7 @@ function initHeroCanvas() {
           ctx.beginPath();
           ctx.moveTo(particles[i].x, particles[i].y);
           ctx.lineTo(particles[j].x, particles[j].y);
-          ctx.strokeStyle = `rgba(56, 189, 248, ${alpha * 0.35})`;
+          ctx.strokeStyle = `rgba(0, 210, 255, ${alpha * 0.35})`;
           ctx.lineWidth = 1;
           ctx.stroke();
         }
@@ -264,9 +282,9 @@ function initTimeline() {
 }
 
 /* --------------------------------------------------------------------------
-   7. Portfolio Filter & Modal
+   7. Solutions Filter & Modal
    -------------------------------------------------------------------------- */
-function initPortfolio() {
+function initSolutions() {
   const portfolioTabs = document.querySelectorAll('.portfolio-tab-btn');
   const portfolioCards = document.querySelectorAll('.portfolio-card');
 
@@ -300,8 +318,8 @@ function initPricingCalculator() {
   if (!scopeRange || !totalCostDisplay) return;
 
   function calculate() {
-    const scopeVal = parseInt(scopeRange.value) || 1; // 1 to 5
-    const timelineVal = parseInt(timelineRange.value) || 1; // 1 to 4 months
+    const scopeVal = parseInt(scopeRange.value) || 1;
+    const timelineVal = parseInt(timelineRange.value) || 1;
     const hasAI = aiCheckbox && aiCheckbox.checked ? 3500 : 0;
     const hasCloud = cloudCheckbox && cloudCheckbox.checked ? 2500 : 0;
 
@@ -364,14 +382,14 @@ function initContactForm() {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
-    btn.innerHTML = 'Sending... 🚀';
+    btn.innerHTML = 'Sending Request... ⚡';
     btn.disabled = true;
 
     setTimeout(() => {
       btn.innerHTML = 'Project Inquiry Sent! ✅';
       btn.style.background = '#10b981';
       if (formStatus) {
-        formStatus.innerHTML = '<div style="padding:12px; background:rgba(16,185,129,0.15); border:1px solid #10b981; color:#10b981; border-radius:8px; margin-top:16px;">Thank you! Our AI tech experts will review your request and get back within 2 hours.</div>';
+        formStatus.innerHTML = '<div style="padding:14px; background:rgba(16,185,129,0.15); border:1px solid #10b981; color:#10b981; border-radius:10px; margin-top:16px; font-weight:600;">Thank you! Our BayexSolutions architects will review your request and reach out within 2 hours.</div>';
       }
       form.reset();
     }, 1200);
@@ -395,10 +413,11 @@ function initAIChatbot() {
   if (closeBtn) closeBtn.addEventListener('click', () => box.classList.remove('open'));
 
   const botKnowledge = {
-    'services': 'We offer AI & Generative AI Solutions, Custom SaaS, Web & Mobile App Development, Cloud Architecture (AWS/Azure/GCP), DevOps, and Data Analytics.',
-    'pricing': 'Our Starter tier begins at $4,999/project, Professional at $12,999, and Custom Enterprise options are available. You can also test our interactive calculator on the page!',
-    'timeline': 'Typical MVP builds take 4-6 weeks, while enterprise AI & cloud migrations range from 8-12 weeks.',
-    'hello': 'Hello! 👋 I am BayexBot, your AI Assistant. How can BayexSolutions help accelerate your project today?'
+    'services': 'BayexSolutions provides AI & Generative AI Solutions, Web & Mobile App Development, Cloud Architecture (AWS/Azure/GCP), DevOps, UI/UX Design, and Digital Transformation.',
+    'solutions': 'We offer pre-engineered solutions including Wedding Portals, Restaurant QR Menus, Corporate Business Sites, E-commerce, School Management Systems, Hospital Systems, AI Chatbots, and Cloud Infrastructure.',
+    'pricing': 'Our Starter tier begins at $4,999/project, Professional tier at $12,999, and Custom Enterprise options are available.',
+    'timeline': 'Typical web & mobile builds take 4-6 weeks, while enterprise AI systems and cloud migrations range from 8-12 weeks.',
+    'hello': 'Hello! 👋 I am BayexBot. How can BayexSolutions help accelerate your software project today?'
   };
 
   function handleSend() {
@@ -411,7 +430,7 @@ function initAIChatbot() {
 
     // Bot Response Logic
     setTimeout(() => {
-      let reply = "Thanks for reaching out! Our senior technical architects are ready to discuss your specific requirements. Would you like to schedule a free 30-min strategy call?";
+      let reply = "Thanks for your inquiry! Our senior solution architects at BayexSolutions are ready to discuss your specific requirements. Would you like to schedule a strategy call?";
       const lower = text.toLowerCase();
       
       for (let key in botKnowledge) {
@@ -468,7 +487,7 @@ function openModal(title, contentHtml) {
     modal.innerHTML = `
       <div class="modal-content">
         <button class="modal-close" onclick="closeModal()">✕</button>
-        <h3 id="modal-title" style="font-size:1.8rem; margin-bottom:16px;"></h3>
+        <h3 id="modal-title" style="font-size:1.8rem; margin-bottom:16px; color:var(--accent);"></h3>
         <div id="modal-body"></div>
       </div>
     `;
