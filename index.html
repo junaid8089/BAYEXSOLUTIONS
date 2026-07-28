@@ -85,7 +85,7 @@
           <li><a href="#technologies" class="nav-link">Technologies</a></li>
           <li><a href="#industries" class="nav-link">Industries</a></li>
           <li><a href="#process" class="nav-link">Process</a></li>
-          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#solutions" class="nav-link">Solutions</a></li>
           <li><a href="#testimonials" class="nav-link">Reviews</a></li>
           <li><a href="#blog" class="nav-link">Blog</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
@@ -581,205 +581,281 @@
     </div>
   </section>
 
-  <!-- Portfolio Section -->
-  <section class="section-padding" id="portfolio">
+  <!-- Featured Solutions Section -->
+  <section class="section-padding" id="solutions">
     <div class="container">
       <div class="text-center">
-        <span class="section-subtitle">Case Studies</span>
-        <h2 class="section-title">Featured Success Stories</h2>
-        <p class="section-description">Explore how our engineering teams solved complex technical hurdles for enterprise leaders.</p>
+        <span class="section-subtitle">Turn-Key Product Offerings</span>
+        <h2 class="section-title">Featured Solutions</h2>
+        <p class="section-description">Pre-engineered, customizable software solutions designed for rapid deployment and seamless enterprise scale.</p>
       </div>
 
-      <!-- Portfolio Filters -->
+      <!-- Solutions Filter Tabs -->
       <div class="filter-tabs">
-        <button class="tab-btn portfolio-tab-btn active" data-port-filter="all">All Projects</button>
-        <button class="tab-btn portfolio-tab-btn" data-port-filter="ai">AI & Agents</button>
-        <button class="tab-btn portfolio-tab-btn" data-port-filter="enterprise">Enterprise</button>
-        <button class="tab-btn portfolio-tab-btn" data-port-filter="saas">SaaS & Web</button>
-        <button class="tab-btn portfolio-tab-btn" data-port-filter="mobile">Mobile Apps</button>
+        <button class="tab-btn portfolio-tab-btn active" data-port-filter="all">All Solutions</button>
+        <button class="tab-btn portfolio-tab-btn" data-port-filter="web">Web & Mobile</button>
+        <button class="tab-btn portfolio-tab-btn" data-port-filter="enterprise">Enterprise Systems</button>
+        <button class="tab-btn portfolio-tab-btn" data-port-filter="ai">AI & Cloud</button>
       </div>
 
-      <!-- Portfolio Grid (12 Projects) -->
+      <!-- Solutions Grid (8 Featured Solutions) -->
       <div class="portfolio-grid">
-        <!-- 1 -->
-        <div class="glass-card portfolio-card" data-category="ai">
-          <div class="portfolio-img-box">
-            <div class="portfolio-img-placeholder">🤖 AI</div>
-            <div class="portfolio-overlay">
-              <button class="btn btn-primary" onclick="openModal('AI Chatbot Platform Case Study', '<p><strong>Impact:</strong> Handled 1.2M monthly customer inquiries with 94% automated resolution rate.<br><br><strong>Stack:</strong> Python, LangChain, OpenAI, Redis, Next.js, Docker.</p>')">View Case Study</button>
+        <!-- 1: Wedding Website -->
+        <div class="glass-card portfolio-card" data-category="web">
+          <div class="portfolio-img-box" style="background: linear-gradient(135deg, #4c1d95 0%, #1e1b4b 100%);">
+            <div style="text-align:center; padding:20px;">
+              <div style="font-size:3.5rem; margin-bottom:6px;">💒</div>
+              <div style="font-size:0.85rem; font-weight:700; color:#c084fc; text-transform:uppercase; letter-spacing:0.05em;">Digital Invitation & RSVP</div>
+            </div>
+            <div class="portfolio-overlay" style="display:flex; gap:10px; flex-wrap:wrap; padding:16px;">
+              <button class="btn btn-primary" style="padding:10px 18px; font-size:0.85rem;" onclick="openModal('Wedding Website Solution', '<h3>Wedding Website Solution</h3><p>An elegant, interactive wedding portal featuring personalized digital invitations, real-time RSVP submission, live event countdown, interactive photo gallery, event schedule, Google Maps venue direction, and guest list management panel.</p><br><ul style=\'margin-left:20px; line-height:1.8;\'><li>✓ Digital Invitation & RSVP System</li><li>✓ Real-Time Guest Management Admin</li><li>✓ Interactive Countdown Timer & Schedule</li><li>✓ Google Maps Venue Directions</li><li>✓ High-Resolution Photo Gallery</li></ul>')">View Demo</button>
+              <a href="#contact" class="btn btn-secondary" style="padding:10px 18px; font-size:0.85rem;">Get Started</a>
             </div>
           </div>
           <div class="portfolio-body">
-            <div class="portfolio-cat">AI & Generative AI</div>
-            <h3>Enterprise AI Chatbot Platform</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:6px;">Multi-lingual conversational AI agent with real-time vector memory search.</p>
+            <div class="portfolio-cat">Web Solution</div>
+            <h3>Wedding Website Platform</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin:8px 0 16px 0;">Digital invitations, RSVP system, live countdown timer, event schedule, photo gallery, and guest management admin.</p>
+            <ul style="list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:6px; font-size:0.8rem; color:var(--text-muted); margin-bottom:16px;">
+              <li>✓ Digital Invitation</li>
+              <li>✓ RSVP System</li>
+              <li>✓ Countdown Timer</li>
+              <li>✓ Event Schedule</li>
+              <li>✓ Photo Gallery</li>
+              <li>✓ Guest Management</li>
+            </ul>
+            <div class="service-tags">
+              <span class="tag">React</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">Google Maps API</span>
+            </div>
           </div>
         </div>
 
-        <!-- 2 -->
-        <div class="glass-card portfolio-card" data-category="enterprise">
-          <div class="portfolio-img-box">
-            <div class="portfolio-img-placeholder">🏥 Health</div>
-            <div class="portfolio-overlay">
-              <button class="btn btn-primary" onclick="openModal('Smart Hospital Management System', '<p><strong>Impact:</strong> Unified patient records across 45 hospitals, cutting check-in times by 65%.<br><br><strong>Stack:</strong> React, Node.js, PostgreSQL, AWS, Docker.</p>')">View Case Study</button>
+        <!-- 2: Restaurant QR Code Menu -->
+        <div class="glass-card portfolio-card" data-category="web">
+          <div class="portfolio-img-box" style="background: linear-gradient(135deg, #065f46 0%, #064e3b 100%);">
+            <div style="text-align:center; padding:20px;">
+              <div style="font-size:3.5rem; margin-bottom:6px;">🍽️</div>
+              <div style="font-size:0.85rem; font-weight:700; color:#34d399; text-transform:uppercase; letter-spacing:0.05em;">Contactless Menu & Ordering</div>
+            </div>
+            <div class="portfolio-overlay" style="display:flex; gap:10px; flex-wrap:wrap; padding:16px;">
+              <button class="btn btn-primary" style="padding:10px 18px; font-size:0.85rem;" onclick="openModal('Restaurant QR Menu Solution', '<h3>Restaurant QR Code Menu Solution</h3><p>Streamline dining experiences with instant table QR code scanning, dynamic digital menu categories, daily specials updates, contactless ordering, and a live admin dashboard for kitchen staff.</p><br><ul style=\'margin-left:20px; line-height:1.8;\'><li>✓ Table QR Code Generation</li><li>✓ Contactless Mobile Ordering</li><li>✓ Dynamic Categories & Daily Specials</li><li>✓ Admin Management Dashboard</li><li>✓ 100% Mobile Responsive PWA</li></ul>')">View Demo</button>
+              <a href="#contact" class="btn btn-secondary" style="padding:10px 18px; font-size:0.85rem;">Get Started</a>
             </div>
           </div>
           <div class="portfolio-body">
-            <div class="portfolio-cat">Healthcare</div>
-            <h3>Smart Hospital System</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:6px;">HIPAA-compliant EHR and patient portal connecting doctors, labs & billing.</p>
+            <div class="portfolio-cat">Hospitality & Web</div>
+            <h3>Restaurant QR Code Menu</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin:8px 0 16px 0;">Contactless ordering, table QR codes, admin menu dashboard, category filters, daily specials, and mobile PWA support.</p>
+            <ul style="list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:6px; font-size:0.8rem; color:var(--text-muted); margin-bottom:16px;">
+              <li>✓ QR Code Menu</li>
+              <li>✓ Contactless Ordering</li>
+              <li>✓ Admin Dashboard</li>
+              <li>✓ Categories & Specials</li>
+              <li>✓ Table QR Codes</li>
+              <li>✓ Mobile Responsive</li>
+            </ul>
+            <div class="service-tags">
+              <span class="tag">Vue.js</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">PWA</span>
+            </div>
           </div>
         </div>
 
-        <!-- 3 -->
-        <div class="glass-card portfolio-card" data-category="enterprise">
-          <div class="portfolio-img-box">
-            <div class="portfolio-img-placeholder">💼 CRM</div>
-            <div class="portfolio-overlay">
-              <button class="btn btn-primary" onclick="openModal('AI-Driven Enterprise CRM', '<p><strong>Impact:</strong> Boosted sales conversion rates by 32% with predictive deal lead scoring.<br><br><strong>Stack:</strong> Next.js, Python, FastAPI, PostgreSQL, Kubernetes.</p>')">View Case Study</button>
+        <!-- 3: Business Website -->
+        <div class="glass-card portfolio-card" data-category="web">
+          <div class="portfolio-img-box" style="background: linear-gradient(135deg, #1e3a8a 0%, #1e1b4b 100%);">
+            <div style="text-align:center; padding:20px;">
+              <div style="font-size:3.5rem; margin-bottom:6px;">🌐</div>
+              <div style="font-size:0.85rem; font-weight:700; color:#60a5fa; text-transform:uppercase; letter-spacing:0.05em;">Corporate Brand Suite</div>
+            </div>
+            <div class="portfolio-overlay" style="display:flex; gap:10px; flex-wrap:wrap; padding:16px;">
+              <button class="btn btn-primary" style="padding:10px 18px; font-size:0.85rem;" onclick="openModal('Business Website Solution', '<h3>Enterprise Business Website Solution</h3><p>High-converting corporate website engineered for top Google SEO rankings, brand prestige, automated lead capture, interactive service showcases, and real-time visitor analytics.</p><br><ul style=\'margin-left:20px; line-height:1.8;\'><li>✓ Modern Glassmorphic Corporate Branding</li><li>✓ Instant Lead Capture & CRM Hook</li><li>✓ Sub-Second Page Load Speed (Lighthouse 95+)</li><li>✓ Custom Headless CMS</li></ul>')">View Demo</button>
+              <a href="#contact" class="btn btn-secondary" style="padding:10px 18px; font-size:0.85rem;">Get Started</a>
             </div>
           </div>
           <div class="portfolio-body">
-            <div class="portfolio-cat">Enterprise</div>
-            <h3>AI-Powered CRM Suite</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:6px;">Automated pipeline management with sentiment analysis and auto-emails.</p>
-          </div>
-        </div>
-
-        <!-- 4 -->
-        <div class="glass-card portfolio-card" data-category="enterprise">
-          <div class="portfolio-img-box">
-            <div class="portfolio-img-placeholder">⚙️ ERP</div>
-            <div class="portfolio-overlay">
-              <button class="btn btn-primary" onclick="openModal('Cloud-Native ERP Suite', '<p><strong>Impact:</strong> Replaced 4 legacy tools, processing $400M in annual inventory movements.<br><br><strong>Stack:</strong> Java, Spring Boot, Angular, Azure, Kafka.</p>')">View Case Study</button>
+            <div class="portfolio-cat">Corporate Web</div>
+            <h3>Business Website Suite</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin:8px 0 16px 0;">Corporate branding, lead capture forms, service showcase, SEO optimization, fast loading, and analytics integration.</p>
+            <ul style="list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:6px; font-size:0.8rem; color:var(--text-muted); margin-bottom:16px;">
+              <li>✓ Corporate Branding</li>
+              <li>✓ Lead Capture</li>
+              <li>✓ Service Showcase</li>
+              <li>✓ SEO Optimized</li>
+              <li>✓ Fast Page Speed</li>
+              <li>✓ Analytics Suite</li>
+            </ul>
+            <div class="service-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Tailwind</span>
             </div>
           </div>
-          <div class="portfolio-body">
-            <div class="portfolio-cat">Logistics & ERP</div>
-            <h3>Cloud-Native ERP Suite</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:6px;">Real-time inventory, procurement, and accounting management for manufacturing.</p>
-          </div>
         </div>
 
-        <!-- 5 -->
-        <div class="glass-card portfolio-card" data-category="enterprise">
-          <div class="portfolio-img-box">
-            <div class="portfolio-img-placeholder">👥 HRMS</div>
-            <div class="portfolio-overlay">
-              <button class="btn btn-primary" onclick="openModal('Next-Gen HRMS Platform', '<p><strong>Impact:</strong> Streamlined global payroll and performance reviews for 10,000+ employees.<br><br><strong>Stack:</strong> Vue.js, Node.js, MongoDB, Docker.</p>')">View Case Study</button>
+        <!-- 4: E-commerce Website -->
+        <div class="glass-card portfolio-card" data-category="web">
+          <div class="portfolio-img-box" style="background: linear-gradient(135deg, #831843 0%, #500724 100%);">
+            <div style="text-align:center; padding:20px;">
+              <div style="font-size:3.5rem; margin-bottom:6px;">🛒</div>
+              <div style="font-size:0.85rem; font-weight:700; color:#f472b6; text-transform:uppercase; letter-spacing:0.05em;">Online Store Engine</div>
             </div>
-          </div>
-          <div class="portfolio-body">
-            <div class="portfolio-cat">Human Resources</div>
-            <h3>Next-Gen HRMS Platform</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:6px;">All-in-one workforce portal, automated payroll, and performance appraisal tracking.</p>
-          </div>
-        </div>
-
-        <!-- 6 -->
-        <div class="glass-card portfolio-card" data-category="saas">
-          <div class="portfolio-img-box">
-            <div class="portfolio-img-placeholder">🛍️ E-Com</div>
-            <div class="portfolio-overlay">
-              <button class="btn btn-primary" onclick="openModal('Multi-Vendor Marketplace', '<p><strong>Impact:</strong> Processed $50M GMV during Black Friday with 0 downtime.<br><br><strong>Stack:</strong> Next.js, GraphQL, Redis, Stripe, AWS CloudFront.</p>')">View Case Study</button>
+            <div class="portfolio-overlay" style="display:flex; gap:10px; flex-wrap:wrap; padding:16px;">
+              <button class="btn btn-primary" style="padding:10px 18px; font-size:0.85rem;" onclick="openModal('E-commerce Solution', '<h3>E-commerce Storefront Solution</h3><p>End-to-end multi-currency online store platform featuring product catalogs, instant cart checkout, payment gateways (Stripe, PayPal), real-time order tracking, and inventory sync.</p><br><ul style=\'margin-left:20px; line-height:1.8;\'><li>✓ Product Catalog & Dynamic Filters</li><li>✓ Secure One-Click Checkout</li><li>✓ Automated Inventory Tracking</li><li>✓ Order Status Notifications</li></ul>')">View Demo</button>
+              <a href="#contact" class="btn btn-secondary" style="padding:10px 18px; font-size:0.85rem;">Get Started</a>
             </div>
           </div>
           <div class="portfolio-body">
             <div class="portfolio-cat">E-Commerce</div>
-            <h3>Multi-Vendor Marketplace</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:6px;">Sub-second product searches, real-time vendor payouts, and dynamic pricing.</p>
+            <h3>E-commerce Store Platform</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin:8px 0 16px 0;">Product catalog, shopping cart, multi-currency checkout, order tracking, inventory management, and customer portal.</p>
+            <ul style="list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:6px; font-size:0.8rem; color:var(--text-muted); margin-bottom:16px;">
+              <li>✓ Product Catalog</li>
+              <li>✓ Shopping Cart</li>
+              <li>✓ Payment Gateways</li>
+              <li>✓ Order Tracking</li>
+              <li>✓ Inventory Management</li>
+              <li>✓ Customer Portal</li>
+            </ul>
+            <div class="service-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Stripe</span>
+            </div>
           </div>
         </div>
 
-        <!-- 7 -->
-        <div class="glass-card portfolio-card" data-category="mobile">
-          <div class="portfolio-img-box">
-            <div class="portfolio-img-placeholder">🍕 Food App</div>
-            <div class="portfolio-overlay">
-              <button class="btn btn-primary" onclick="openModal('Food Delivery App Case Study', '<p><strong>Impact:</strong> 500,000+ app downloads on iOS & Android with 4.8 star average rating.<br><br><strong>Stack:</strong> Flutter, Firebase, Google Maps API, Node.js.</p>')">View Case Study</button>
+        <!-- 5: AI Chatbot -->
+        <div class="glass-card portfolio-card" data-category="ai">
+          <div class="portfolio-img-box" style="background: linear-gradient(135deg, #1e1b4b 0%, #311b92 100%);">
+            <div style="text-align:center; padding:20px;">
+              <div style="font-size:3.5rem; margin-bottom:6px;">🤖</div>
+              <div style="font-size:0.85rem; font-weight:700; color:#a78bfa; text-transform:uppercase; letter-spacing:0.05em;">Autonomous Conversational Agent</div>
+            </div>
+            <div class="portfolio-overlay" style="display:flex; gap:10px; flex-wrap:wrap; padding:16px;">
+              <button class="btn btn-primary" style="padding:10px 18px; font-size:0.85rem;" onclick="openModal('AI Chatbot Solution', '<h3>Autonomous AI Chatbot Solution</h3><p>Deploy an intelligent 24/7 AI agent trained on your enterprise documentation. Features multi-lingual support, vector database memory, RAG search, and CRM auto-ticketing.</p><br><ul style=\'margin-left:20px; line-height:1.8;\'><li>✓ 24/7 Automated Lead Qualification</li><li>✓ Natural Language Processing (NLP)</li><li>✓ Vector DB (Pinecone / Chroma) Integration</li><li>✓ Live Agent Escalation Hooks</li></ul>')">View Demo</button>
+              <a href="#contact" class="btn btn-secondary" style="padding:10px 18px; font-size:0.85rem;">Get Started</a>
             </div>
           </div>
           <div class="portfolio-body">
-            <div class="portfolio-cat">Mobile App</div>
-            <h3>Express Food Delivery App</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:6px;">Live driver GPS tracking, in-app messaging, and instant digital payments.</p>
-          </div>
-        </div>
-
-        <!-- 8 -->
-        <div class="glass-card portfolio-card" data-category="saas">
-          <div class="portfolio-img-box">
-            <div class="portfolio-img-placeholder">💳 Fintech</div>
-            <div class="portfolio-overlay">
-              <button class="btn btn-primary" onclick="openModal('Neo-Banking Dashboard Case Study', '<p><strong>Impact:</strong> Bank-level encryption handling 50,000 daily wire transfers.<br><br><strong>Stack:</strong> React, TypeScript, C# .NET Core, SQL Server.</p>')">View Case Study</button>
+            <div class="portfolio-cat">Artificial Intelligence</div>
+            <h3>Autonomous AI Chatbot</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin:8px 0 16px 0;">24/7 automated support, Natural Language Processing, multi-lingual capabilities, vector memory, and CRM integration.</p>
+            <ul style="list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:6px; font-size:0.8rem; color:var(--text-muted); margin-bottom:16px;">
+              <li>✓ 24/7 Auto-Support</li>
+              <li>✓ NLP Intelligence</li>
+              <li>✓ Multi-Lingual</li>
+              <li>✓ Vector Memory</li>
+              <li>✓ CRM Integration</li>
+              <li>✓ Analytics Engine</li>
+            </ul>
+            <div class="service-tags">
+              <span class="tag">Python</span>
+              <span class="tag">OpenAI</span>
+              <span class="tag">LangChain</span>
             </div>
           </div>
-          <div class="portfolio-body">
-            <div class="portfolio-cat">Fintech</div>
-            <h3>Neo-Banking Dashboard</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:6px;">Real-time transaction tracking, virtual card issuance, and FX currency exchange.</p>
-          </div>
         </div>
 
-        <!-- 9 -->
+        <!-- 6: School Management System -->
         <div class="glass-card portfolio-card" data-category="enterprise">
-          <div class="portfolio-img-box">
-            <div class="portfolio-img-placeholder">📡 IoT</div>
-            <div class="portfolio-overlay">
-              <button class="btn btn-primary" onclick="openModal('Industrial IoT Monitoring Dashboard', '<p><strong>Impact:</strong> Monitored 15,000 sensors in real-time, detecting anomalies before failure.<br><br><strong>Stack:</strong> Python, TimescaleDB, Grafana, React, MQTT.</p>')">View Case Study</button>
+          <div class="portfolio-img-box" style="background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 100%);">
+            <div style="text-align:center; padding:20px;">
+              <div style="font-size:3.5rem; margin-bottom:6px;">🏫</div>
+              <div style="font-size:0.85rem; font-weight:700; color:#38bdf8; text-transform:uppercase; letter-spacing:0.05em;">EdTech Operating System</div>
+            </div>
+            <div class="portfolio-overlay" style="display:flex; gap:10px; flex-wrap:wrap; padding:16px;">
+              <button class="btn btn-primary" style="padding:10px 18px; font-size:0.85rem;" onclick="openModal('School Management Solution', '<h3>School Management System Solution</h3><p>Comprehensive educational ERP system automating student admissions, digital gradebooks, attendance tracking, tuition fee billing, parent notification portals, and automated timetable scheduling.</p><br><ul style=\'margin-left:20px; line-height:1.8;\'><li>✓ Student & Parent Self-Service Portals</li><li>✓ Digital Gradebook & Progress Cards</li><li>✓ Online Fee Collection & Invoicing</li><li>✓ Automated Class Timetable Scheduler</li></ul>')">View Demo</button>
+              <a href="#contact" class="btn btn-secondary" style="padding:10px 18px; font-size:0.85rem;">Get Started</a>
             </div>
           </div>
           <div class="portfolio-body">
-            <div class="portfolio-cat">Manufacturing</div>
-            <h3>Industrial IoT Telemetry</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:6px;">High-speed sensor data ingestion, predictive maintenance & alert engine.</p>
+            <div class="portfolio-cat">EdTech ERP</div>
+            <h3>School Management System</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin:8px 0 16px 0;">Student portal, automated gradebook, attendance tracking, online fee management, parent messaging, and timetables.</p>
+            <ul style="list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:6px; font-size:0.8rem; color:var(--text-muted); margin-bottom:16px;">
+              <li>✓ Student Portal</li>
+              <li>✓ Digital Gradebook</li>
+              <li>✓ Attendance Tracker</li>
+              <li>✓ Fee Management</li>
+              <li>✓ Parent SMS/Email</li>
+              <li>✓ Timetable Generator</li>
+            </ul>
+            <div class="service-tags">
+              <span class="tag">Angular</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
           </div>
         </div>
 
-        <!-- 10 -->
-        <div class="glass-card portfolio-card" data-category="saas">
-          <div class="portfolio-img-box">
-            <div class="portfolio-img-placeholder">🎓 LMS</div>
-            <div class="portfolio-overlay">
-              <button class="btn btn-primary" onclick="openModal('Adaptive Learning Portal Case Study', '<p><strong>Impact:</strong> Served 200,000 active students across 12 countries.<br><br><strong>Stack:</strong> Next.js, WebRTC, Tailwind, PostgreSQL.</p>')">View Case Study</button>
+        <!-- 7: Hospital Management System -->
+        <div class="glass-card portfolio-card" data-category="enterprise">
+          <div class="portfolio-img-box" style="background: linear-gradient(135deg, #134e4a 0%, #047857 100%);">
+            <div style="text-align:center; padding:20px;">
+              <div style="font-size:3.5rem; margin-bottom:6px;">🏥</div>
+              <div style="font-size:0.85rem; font-weight:700; color:#2dd4bf; text-transform:uppercase; letter-spacing:0.05em;">HIPAA Health Platform</div>
+            </div>
+            <div class="portfolio-overlay" style="display:flex; gap:10px; flex-wrap:wrap; padding:16px;">
+              <button class="btn btn-primary" style="padding:10px 18px; font-size:0.85rem;" onclick="openModal('Hospital Management Solution', '<h3>Hospital Management System Solution</h3><p>Enterprise healthcare platform engineered for HIPAA compliance. Unifies Electronic Health Records (EHR), online doctor scheduling, pharmacy inventory, lab results, and patient billing.</p><br><ul style=\'margin-left:20px; line-height:1.8;\'><li>✓ Encrypted Electronic Health Records (EHR)</li><li>✓ Appointment Booking & Doctor Roster</li><li>✓ Pharmacy & Inventory Management</li><li>✓ Insurance Claims & Patient Billing</li></ul>')">View Demo</button>
+              <a href="#contact" class="btn btn-secondary" style="padding:10px 18px; font-size:0.85rem;">Get Started</a>
             </div>
           </div>
           <div class="portfolio-body">
-            <div class="portfolio-cat">EdTech</div>
-            <h3>Adaptive Learning Portal</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:6px;">Live video classrooms, AI homework grading, and student progress graphs.</p>
+            <div class="portfolio-cat">Healthcare Systems</div>
+            <h3>Hospital Management System</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin:8px 0 16px 0;">HIPAA EHR records, doctor appointment booking, pharmacy inventory, insurance billing, and patient self-service portal.</p>
+            <ul style="list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:6px; font-size:0.8rem; color:var(--text-muted); margin-bottom:16px;">
+              <li>✓ EHR Records</li>
+              <li>✓ Appointment Booking</li>
+              <li>✓ Doctor Schedules</li>
+              <li>✓ Pharmacy Inventory</li>
+              <li>✓ Billing & Claims</li>
+              <li>✓ Patient Portal</li>
+            </ul>
+            <div class="service-tags">
+              <span class="tag">React</span>
+              <span class="tag">Java Spring</span>
+              <span class="tag">AWS Cloud</span>
+            </div>
           </div>
         </div>
 
-        <!-- 11 -->
-        <div class="glass-card portfolio-card" data-category="saas">
-          <div class="portfolio-img-box">
-            <div class="portfolio-img-placeholder">🏠 Real Estate</div>
-            <div class="portfolio-overlay">
-              <button class="btn btn-primary" onclick="openModal('Real Estate Portal Case Study', '<p><strong>Impact:</strong> Accelerated property listing viewings by 40% with virtual tours.<br><br><strong>Stack:</strong> Three.js, React, Node.js, AWS S3.</p>')">View Case Study</button>
+        <!-- 8: Cloud & DevOps Solutions -->
+        <div class="glass-card portfolio-card" data-category="ai">
+          <div class="portfolio-img-box" style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);">
+            <div style="text-align:center; padding:20px;">
+              <div style="font-size:3.5rem; margin-bottom:6px;">☁️</div>
+              <div style="font-size:0.85rem; font-weight:700; color:#38bdf8; text-transform:uppercase; letter-spacing:0.05em;">Cloud Automation Suite</div>
+            </div>
+            <div class="portfolio-overlay" style="display:flex; gap:10px; flex-wrap:wrap; padding:16px;">
+              <button class="btn btn-primary" style="padding:10px 18px; font-size:0.85rem;" onclick="openModal('Cloud & DevOps Solution', '<h3>Cloud & DevOps Solutions Blueprint</h3><p>Enterprise infrastructure framework incorporating Infrastructure as Code (Terraform), auto-scaling Kubernetes cluster orchestration, GitHub Actions CI/CD pipelines, and 24/7 APM monitoring.</p><br><ul style=\'margin-left:20px; line-height:1.8;\'><li>✓ Multi-Cloud (AWS / Azure / GCP) Infrastructure</li><li>✓ Kubernetes Auto-scaling Cluster Setup</li><li>✓ Zero-Downtime Deployment Pipelines</li><li>✓ Real-Time Telemetry & Alerting (Grafana)</li></ul>')">View Demo</button>
+              <a href="#contact" class="btn btn-secondary" style="padding:10px 18px; font-size:0.85rem;">Get Started</a>
             </div>
           </div>
           <div class="portfolio-body">
-            <div class="portfolio-cat">Real Estate</div>
-            <h3>Real Estate Marketplace</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:6px;">Interactive 3D floor plans, mortgage calculators, and agent scheduling.</p>
+            <div class="portfolio-cat">Cloud & Infrastructure</div>
+            <h3>Cloud & DevOps Solutions</h3>
+            <p style="font-size:0.9rem; color:var(--text-muted); margin:8px 0 16px 0;">AWS/Azure architecture, Kubernetes cluster orchestration, CI/CD automated pipelines, and zero-downtime 24/7 monitoring.</p>
+            <ul style="list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:6px; font-size:0.8rem; color:var(--text-muted); margin-bottom:16px;">
+              <li>✓ Multi-Cloud Setup</li>
+              <li>✓ Kubernetes Autoscaling</li>
+              <li>✓ CI/CD Pipelines</li>
+              <li>✓ Zero-Downtime Push</li>
+              <li>✓ Infrastructure as Code</li>
+              <li>✓ 24/7 APM Telemetry</li>
+            </ul>
+            <div class="service-tags">
+              <span class="tag">Terraform</span>
+              <span class="tag">Kubernetes</span>
+              <span class="tag">Docker</span>
+            </div>
           </div>
         </div>
 
-        <!-- 12 -->
-        <div class="glass-card portfolio-card" data-category="saas">
-          <div class="portfolio-img-box">
-            <div class="portfolio-img-placeholder">📊 SaaS</div>
-            <div class="portfolio-overlay">
-              <button class="btn btn-primary" onclick="openModal('SaaS Analytics Dashboard', '<p><strong>Impact:</strong> Handled 10M daily events with sub-50ms query response times.<br><br><strong>Stack:</strong> ClickHouse, Go, React, Tailwind.</p>')">View Case Study</button>
-            </div>
-          </div>
-          <div class="portfolio-body">
-            <div class="portfolio-cat">SaaS</div>
-            <h3>SaaS Analytics Engine</h3>
-            <p style="font-size:0.9rem; color:var(--text-muted); margin-top:6px;">Real-time cohort retention charts, revenue MRR metrics & user session replays.</p>
-          </div>
-        </div>
       </div>
     </div>
   </section>
